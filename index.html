@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+    <fieldset>
+        <legend>Datos del servicio</legend>
+       
+            <label for="text">Servicio/Curso solicitado:</label>
+            <input type="text" id="nombre" name="nombre" required><br><br>
+            <label for="text">Horario Disponible:</label>
+            <input type="checkbox" id="horario" name="horario">
+            <label for="horario">Mañana</label>
+            <input type="checkbox" id="horario" name="horario">
+            <label for="horario">Tarde</label>
+            <input type="checkbox" id="horario" name="horario">
+            <label for="horario">Noche</label>
+            <input type="checkbox" id="horario" name="horario">
+            <label for="horario">Sábado</label>
+            <input type="checkbox" id="horario" name="horario">
+            <label for="horario">Domingo</label><br>
+    </fieldset>
+    <fieldset>
+        <legend>Datos personales</legend>
+         <label for="apellido">Apellido:</label>
+        <input type="text" id="apellido" name="apellido" required>
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required><br><br>
+        <label for="apodo" >Apodo:</label>
+        <input type="text" id="apodo" name="apodo" required>
+        <label for="cedula-pasaporte">Cédula o Pasaporte:</label>
+        <input type="number" id="cedula-pasaporte" name="cedula-pasaporte" required><br><br>
+        <label for="sexo">sexo:</label> 
+        <label for="mujer">M</label>
+        <input type="radio" id="mujer" name="sexo" value="mujer">
+        <label for="hombre">H</label>
+        <input type="radio" id="hombre" name="sexo" value="hombre"><br><br>
+        <label for="es">Estado Civil:</label>
+        <label for="es">Soltero/a:</label>  
+        <input type="checkbox" id="es" name="es" value="soltero">
+        <label for="es">Casado/a:</label>
+        <input type="checkbox" id="es" name="es" value="casado">
+        <label for="es">Divorciado/a:</label>
+        <input type="checkbox" id="es" name="es" value="divorciado">
+        <label for="es">Unión Libre:</label>
+        <input type="checkbox" id="es" name="es" value="union-libre"><br><br>
+        <label for="direccion">Dirección:</label> 
+        <input type="text" id="direccion" name="direccion" required><br><br>
+         <label for="provincia">Provincia:</label>
+        <input type="text" id="provincia" name="provincia" required>
+        <label for="ciudad">Ciudad:</label>
+        <input type="text" name="ciudad" id="ciudad"><br><br>
+        <label for="municipio">Municipio:</label>
+        <input type="text" name="municipio" id="municipio">
+        <label for="sector-barrio">Sector/Barrio:</label>
+        <input type="text" name="sector-barrio" id="sector-barrio"><br><br>
+        <label for="telefono">Teléfono:</label>
+        <label for="recidencial">Recidencial</label>
+        <input type="number" id="recidencial" name="recidencial">
+        <label for="movil">Móvil</label>
+        <input type="number" id="movil" name="movil">
+        <label for="otro">Otro</label>
+        <input type="number" id="otro" name="otro"><br><br>
+        <label for="fecha-nacimiento">Fecha de Nacimiento:</label>
+        <input type="date" id="fecha-nacimiento" name="fecha-nacimiento">
+        <label for="edad" >Edad:</label>
+        <input type="number" id="edad" name="edad"><br><br>
+        <label for="lugar-nacimiento">Lugar de Nacimiento:</label>
+        <input type="text" id="lugar-nacimiento" name="lugar-nacimiento">
+        <label for="correo-electronico">Correo Electrónico:</label>
+        <input type="email" id="correo-electronico" name="correo-electronico"><br><br>
+        <label for="pregunta">¿Es usted una persona con discapacidad?</label>
+        <label for="pregunta">Si</label>
+        <input type="radio" id="pregunta" name="pregunta" value="si">
+        <label for="pregunta">No</label>
+        <input type="radio" id="pregunta" name="pregunta" value="no"><br><br>
+        <label for="afirmacion">En caso Afirmativo, Especifique cual:</label>
+        <label for="afirmacion">Auditiva</label>
+        <input type="checkbox" id="afirmacion" name="afirmacion" value="auditiva">
+        <label for="afirmacion">Motriz</label>
+        <input type="checkbox" id="afirmacion" name="afirmacion" value="motriz">
+        <label for="afirmacion">Visual</label>
+        <input type="checkbox" id="afirmacion" name="afirmacion" value="visual">
+        <label for="afirmacion">Intelectual</label>
+        <input type="checkbox" id="afirmacion" name="afirmacion" value="intelectual">
+    </fieldset>
+
+    <fieldset>
+        <legend>Datos educacionales</legend>
+         <label for="estudia">estudia en la actualidad:</label>
+         <label for="estudia">Si</label>
+         <input type="checkbox" id="estudia" name="estudia" value="si">
+         <label for="horario">En que horario:</label>
+         <input type="text" name="horario" id="horario">
+         <label for="estudia">No</label>
+         <input type="checkbox" id="estudia" name="estudia" value="no"><br><br>
+         <label for="nivel-educativo">Nivel de Educación:</label>
+         <label for="marcar">(Marcar el ultimo curso aprobado en la educación formal)</label><br><br>
+         <label for="leer-escribir">Sabe leer y escribir:</label>
+         <input type="checkbox" name="leer-escribir" id="leer-escribir"><br><br>
+         <label for="educacion-basica">Educación Básica</label>
+         <input type="checkbox" name="educacion-basica" id="educacion-basica">
+         <label for="grado">Grado:</label>
+         <input type="text" name="grado" id="grado"><br><br>
+         <label for="educacion-media">Educación Media</label>
+         <input type="checkbox" name="educacion-media" id="educacion-media">
+         <label for="grado">Grado:</label>
+         <input type="text" name="grado" id="grado"><br><br>
+         <label for="universitario">Universitario Incompleto</label>
+         <input type="checkbox" name="universitario" id="universitario">
+         <label for="nivel">Nivel:</label>
+         <input type="text" name="nivel" id="nivel">
+         <label for="carrera">Carrera:</label>
+         <input type="text" name="carrera" id="carrera"><br><br>
+         <label for="universitario-completo">Universitario Completo</label>
+         <input type="checkbox" name="universitario-completo" id="universitario-completo">
+         <label for="profecion">Profesión:</label>
+         <input type="text" name="profecion" id="profecion">
+    </fieldset>
+    <fieldset>
+        <legend>Datos laborales</legend>
+        <label for="situacion">Situación laboral:</label>
+        <label for="situacion">Empleado</label>
+        <input type="checkbox" id="situacion" name="situacion" value="empleado">
+        <label for="situacion">Desempleado</label> 
+        <input type="checkbox" id="situacion" name="situacion" value="desempleado">
+        <label for="situacion">Buscando primer empleo</label>
+        <input type="checkbox" id="situacion" name="situacion" value="buscando"><br><br>
+        <label for="trabajador">Trabajador por cuenta propia</label>
+        <input type="checkbox" id="trabajador" name="trabajador" value="cuenta-propia">  
+        <label for="trabajador">jornalero(chipero)</label>
+        <input type="checkbox" id="trabajador" name="trabajador" value="jornalero">
+        <label for="trabajador">Trabajador emprsa familiar</label>
+        <input type="checkbox" id="trabajador" name="trabajador" value="emprsa-familiar">
+        <p>Rellenar solo si es empleado</p>
+        <label for="nombre-empresa">Nombre de la empresa:</label>
+        <input type="text" id="nombre-empresa" name="nombre-empresa">
+        <label for="telefono-empleado">Teléfono:</label>
+        <input type="number" id="telefono-empleado" name="telefono-empleado"><br><br>
+        <label for="ocupacion">Ocupacion o puesto que usted desempeña actualmente</label>
+        <input type="text" id="ocupacion" name="ocupacion"><br><br>
+        <label for="horario">Horario de trabajo</label>
+        <input type="text" id="horario" name="horario"><br><br>
+        <label for="actividad">Actividad principal de la empresa:</label>
+        <input type="text" id="actividad" name="actividad">
+        </fieldset>
+
+    <fieldset>
+        <legend>Información Importante</legend>
+        <label for="recibido">recibido por:</label>
+        <input type="text" id="recibido" name="recibido">
+        <label for="fecha">Fecha:</label>
+        <input type="date" id="fecha" name="fecha"><br><br>
+        <label for="persona-responsable">persona responsable</label>
+        <input type="text" id="persona-responsable" name="persona-responsable"> <br><br>
+        <label for="gerencia-regional">Gerencia regional</label>
+        <input type="text" id="gerencia-regional" name="gerencia-regional"><br><br>
+        <label for="lugar">Centro, empresa o institucion</label>
+        <input type="text" id="lugar" name="lugar">
+
+    </fieldset>
+    <input type="submit" value="Enviar">
+    </form>
+</body>
+</html>
